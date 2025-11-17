@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,800');
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #f4ede4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Montserrat', sans-serif;
+  height: 100vh;
+}
+
+/* --- Conteneur auth --- */
+.auth-container {
+  background: #f4ede4;
+  padding: 100px 100px;      /* compact */
+  border-radius: 12px;
+  box-shadow: 0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22);
+  width: 600px;            /* largeur fixe */
+  max-width: 90%;
+  text-align: center;
+  /* pas de height: 100vh ni 100% */
+}
+
+/* Titre et sous-titre */
+.auth-container h2 {
+  margin-bottom: 10px;
+  font-size: 1.8rem;
+  font-weight: 800;
+}
+
+.auth-container p {
+  margin: 8px 0 15px;
+  font-size: 13px;
+  color: #555;
+}
+
+/* Champs du formulaire */
+input, select {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 6px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+/* Conteneur pour petits champs côte à côte (ex: date) */
+.date-container {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+/* Bouton principal */
+button {
+  width: 100%;
+  padding: 10px 0;
+  margin-top: 10px;
+  border: none;
+  border-radius: 20px;
+  background-color: #6c4429;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 80ms ease-in;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* Liens (connexion / mot de passe) */
+.link {
+  color: #6c4429;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 0.85rem;
+}
